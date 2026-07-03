@@ -1,0 +1,25 @@
+Demo Company - Standard Contract Renewal Terms
+
+Document type: Commercial Terms Summary
+
+Term Length
+- Initial term is 12 months from effective date.
+- Contract auto-renews for successive 12-month periods unless either party gives notice.
+
+Renewal Notice Window
+- Non-renewal notice must be sent at least 45 days before the current term ends.
+- If notice is sent after the 45-day window, the contract renews automatically.
+
+Pricing at Renewal
+- Annual subscription may increase by up to 6% at renewal.
+- Any increase above 6% requires written agreement by both parties.
+
+Termination for Convenience
+- Not available during the active term unless explicitly included in the order form.
+
+Termination for Cause
+- Either party may terminate for material breach if uncured within 30 days of written notice.
+
+Data and Access After Termination
+- Customer can export data for 30 days after termination date.
+- After 30 days, hosted data may be permanently deleted.

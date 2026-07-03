@@ -1,0 +1,27 @@
+Demo Company - Customer Refund Policy
+
+Last updated: February 2026
+
+1) Eligibility
+- Customers can request a refund within 30 calendar days of purchase.
+- Refund requests submitted after 30 days are not eligible unless required by law.
+
+2) Product and Plan Rules
+- Monthly subscriptions: pro-rated refund is available only in the first 14 days.
+- Annual subscriptions: full refund is available in the first 30 days.
+- One-time setup fees are non-refundable once onboarding has started.
+
+3) Exclusions
+- Customized deliverables are non-refundable after client approval of scope.
+- Chargebacks opened before contacting support may delay refund processing.
+
+4) How to Request
+- Email support@democompany.example with order number and reason.
+- The support team replies within 1 business day with next steps.
+
+5) Processing Time
+- Approved refunds are processed in 5 to 10 business days.
+- Original payment method is used whenever possible.
+
+6) Enterprise Contracts
+- Enterprise contracts follow contract-specific termination and refund clauses.

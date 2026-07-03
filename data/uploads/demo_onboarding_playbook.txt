@@ -1,0 +1,29 @@
+Demo Company - Employee Onboarding Playbook
+
+Version: 2026 Q1
+
+Overview
+The onboarding program is designed to get new hires productive in their first two weeks.
+
+Day 1
+- IT provisions laptop and SSO access before 10:00 AM.
+- HR hosts a 30-minute welcome and policy walkthrough.
+- Manager shares the 30-60-90 day goals document.
+
+Day 2 to Day 5
+- New hire completes security awareness and data handling training.
+- Team buddy schedules two shadowing sessions.
+- Product overview session covers customer segments and core workflows.
+
+Week 2
+- New hire delivers a small practical task reviewed by manager and buddy.
+- Manager runs first feedback check-in and removes blockers.
+- Access audit confirms least-privilege permissions.
+
+Tools and Access
+- Required tools: Slack, Jira, Notion, CRM, and company VPN.
+- Access requests are approved by the manager and completed by IT within 24 hours.
+
+Success Criteria
+- By end of week 1: all mandatory training complete.
+- By end of week 2: first task shipped and documented.

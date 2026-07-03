@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+python-dotenv

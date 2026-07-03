@@ -1,0 +1,17 @@
+1- Data Ingestion:
+- Convert any file to Document data structure -> by langchain document loader
+
+Trello token:ATTA343a14d6954cb865ada77ea6ea98603c380a29f0eb5f9cd566f82c6a4723d44e918DCB1C
+
+secret: bbe338aa7a23e3014f71d2c873e230713d00f5a9f23d77c3a1e96ddf40ecd2fc
+API key: a4e5b7517797eeefc1ceef79d815a915
+
+2- chunking of docs using text_splitter.split_documents: change chunk_size=1000,chunk_overlap=200 based on the document type (pdf / technical and so on)
+
+3- generating embeddings by SentenceTransformer
+4- Creating vecor store using chromadb
+5- Create retrieval model using vector_store.collection.query() (cosine distance)
+
+6-used modular coding
+7- Applied what I read in ai engineering book
+8-lang chain -> to load documents and convert them using langchain document loader, to call groq

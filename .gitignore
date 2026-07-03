@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Node
+node_modules/
+
+# Virtual environments
+.venv
+data/pdf/choe-deep-learning2016.pdf
+data/pdf/Machine-Learning-and-Python.pdf
+data/text_files/machine_learning.txt
+data/pdf/pythonSummary.pdf
